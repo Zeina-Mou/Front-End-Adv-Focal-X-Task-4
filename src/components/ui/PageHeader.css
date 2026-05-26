@@ -1,0 +1,25 @@
+.add-page .page-title,
+.show-page .page-title {
+    margin-bottom: 70px;
+    margin-top: 60px;
+}
+
+
+@media (max-width: 1024px) {
+    .add-page .page-title,
+    .show-page .page-title {
+        margin-top: clamp(35px, 5vw, 60px);
+        margin-bottom: clamp(35px, 5vw, 70px);
+        font-size: clamp(24px, 2.8vw, 36px);
+    }
+
+}
+
+@media (max-width: 768px) {
+    .add-page .page-title,
+    .show-page .page-title {
+        margin-top: 24px;
+        margin-bottom: 24px;
+        font-size: 22px;
+    }
+}

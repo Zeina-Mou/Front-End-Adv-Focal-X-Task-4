@@ -1,0 +1,104 @@
+.products-page {
+    display: flex;
+    flex-direction: column;
+    padding: 24px clamp(24px, 4vw, 60px) 16px;
+    height: 100vh;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.products-search-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+}
+
+.products-search {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+}
+
+.products-search-input {
+    width: 100%;
+    padding: 12px 44px 12px 20px;
+    border: 1.5px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-text-dark);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.products-search-input:focus {
+    border-color: var(--color-primary);
+}
+
+.products-search-input::placeholder {
+    color: #CDCDCD;
+}
+
+.products-search-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-text-gray);
+    font-size: 18px;
+    pointer-events: none;
+}
+
+.products-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: clamp(10px, 1.5vw, 20px);
+    flex: 1;
+    min-height: 0;
+}
+
+.products-loading {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: var(--color-text-gray);
+}
+
+.products-pagination {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0 4px;
+    flex-shrink: 0;
+}
+
+/*  Responsive  */
+@media (max-width: 1024px) {
+    .products-page {
+        padding: 20px 20px 12px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .products-page {
+        padding: 16px 14px 10px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

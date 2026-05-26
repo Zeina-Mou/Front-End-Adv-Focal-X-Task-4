@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color-primary: #FEAF00;
+    --color-primary-hover: #E09610;
+    --color-sidebar-bg: #EDE8DF;
+    --color-content-bg: #FFFFFF;
+    --color-text-dark: #000000;
+    --color-text-gray: #6C6C6C;
+    --color-delete: #E74C3C;
+    --color-input-bg: #F5F4F2;
+    --color-card-bg: #FFFFFF;
+    --color-card-shadow: rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-text-dark);
+    background-color: var(--color-content-bg);
+}
+
+.btn {
+    border: none;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    padding: 14px 24px;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-danger {
+    background-color: var(--color-delete);
+    color: #FFFFFF;
+    padding: 12px 24px;
+}
+
+.btn-back {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--color-text-dark);
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-label {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-text-gray);
+}
+
+.input-field {
+    padding: 12px 16px;
+    border: 1.5px solid #E0E0E0;
+    border-radius: 4px;
+    font-size: 14px;
+    color: var(--color-text-dark);
+    background-color: var(--color-content-bg);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-field:focus {
+    border-color: var(--color-primary);
+}
+
+.input-field::placeholder {
+    color: #CDCDCD;
+}
+
+.dashboard-wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.page-container {
+    flex: 1;
+    overflow: hidden;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.page-title {
+    font-size: 48px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 32px;
+}
+
+.text-gray {
+    color: var(--color-text-gray);
+}
+
+.text-dark {
+    color: var(--color-text-dark);
+}
+
+.logo-img {
+    width: auto;
+}

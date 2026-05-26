@@ -1,0 +1,6 @@
+.dashboard-main {
+    flex: 1;
+    height: 100vh;
+    overflow: hidden;
+    background-color: var(--color-content-bg);
+}

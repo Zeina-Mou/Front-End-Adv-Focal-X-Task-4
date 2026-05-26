@@ -1,0 +1,86 @@
+.signup-card {
+    max-width: 30rem;
+    width: 100%;
+    padding: 40px 30px;
+}
+
+.signup-row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.signup-row .input-field {
+    flex: 1;
+    min-width: 0;
+}
+
+.password-requirements {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.req-met {
+    color: #27AE60;
+    font-size: 12px;
+}
+
+.req-unmet {
+    color: var(--color-text-gray);
+    font-size: 12px;
+}
+
+.signup-image-upload {
+    width: 100px;
+    height: 100px;
+    border: 1.5px dashed #CDCDCD;
+    border-radius: 8px;
+    background-color: var(--color-input-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color 0.2s;
+}
+
+.signup-image-upload:hover {
+    border-color: var(--color-primary);
+}
+
+.signup-image-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.signup-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*  Responsive  */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .signup-card {
+        max-width: 480px;
+        padding: 36px 32px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .signup-card {
+        padding: 32px 20px;
+    }
+
+    .signup-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
